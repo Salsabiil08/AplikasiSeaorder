@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
-import { dbService, Menu, CartItem } from "@/lib/dbService";
+import { dbService } from "@/lib/dbService";
 
 interface Menu {
   id_menu: number;
